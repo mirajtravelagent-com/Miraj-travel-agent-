@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Miraj Travel Agent | ሚራጅ የጉዞ ወኪል</title>
+  <meta name="description" content="Miraj Travel Agent - Travel, flight booking, Umrah and Hajj services.">
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Arial,Helvetica,sans-serif;color:#17324d;background:#f7fafc;line-height:1.6}
+    header{background:#073b4c;color:#fff;position:sticky;top:0;z-index:10}
+    nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:16px 20px}
+    .logo{font-size:1.35rem;font-weight:800}
+    .logo span{display:block;font-size:.8rem;color:#ffd166}
+    nav a{color:#fff;text-decoration:none;margin-left:20px;font-weight:600}
+    .hero{min-height:620px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(3,36,48,.9),rgba(3,36,48,.35)),url("https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1800&q=85") center/cover}
+    .hero-inner{max-width:1100px;margin:auto;padding:70px 20px;color:#fff;width:100%}
+    .badge{display:inline-block;background:#ffd166;color:#073b4c;padding:7px 13px;border-radius:30px;font-weight:800;margin-bottom:18px}
+    h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.05;margin-bottom:20px}
+    .hero p{font-size:1.15rem;max-width:650px;margin-bottom:28px}
+    .btn{display:inline-block;background:#ffd166;color:#073b4c;text-decoration:none;padding:13px 22px;border-radius:8px;font-weight:800;margin-right:10px}
+    .btn.secondary{background:#fff}
+    section{max-width:1100px;margin:auto;padding:75px 20px}
+    .section-title{text-align:center;margin-bottom:40px}
+    .section-title h2{font-size:2.2rem;color:#073b4c}
+    .section-title p{color:#667}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .card{background:#fff;border-radius:14px;padding:28px;box-shadow:0 8px 25px rgba(0,0,0,.07)}
+    .icon{font-size:2.3rem;margin-bottom:12px}
+    .card h3{margin-bottom:8px;color:#073b4c}
+    .about{background:#eaf6f8;max-width:none}
+    .about-inner{max-width:1100px;margin:auto;padding:0 20px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+    .about img{width:100%;border-radius:16px}
+    .contact{background:#073b4c;color:#fff;max-width:none}
+    .contact-inner{max-width:1100px;margin:auto;padding:0 20px;text-align:center}
+    .contact h2{font-size:2.3rem;margin-bottom:12px}
+    .contact p{margin:8px 0}
+    .contact a{color:#ffd166;text-decoration:none;font-weight:800}
+    footer{background:#052f3d;color:#cfe5eb;text-align:center;padding:22px}
+
+    .location{background:#fff}
+    .location-inner{max-width:1100px;margin:auto;padding:0 20px;display:grid;grid-template-columns:1fr 320px;gap:45px;align-items:center}
+    .location-card{background:#f7fafc;border-radius:16px;padding:30px;box-shadow:0 8px 25px rgba(0,0,0,.07)}
+    .location-card h3{color:#073b4c;margin-bottom:10px}
+    .qr-box{text-align:center;background:#fff;border-radius:16px;padding:20px;box-shadow:0 8px 25px rgba(0,0,0,.07)}
+    .qr-box img{width:230px;max-width:100%;display:block;margin:0 auto 12px}
+    .qr-box p{font-size:.9rem;color:#667}
+    @media(max-width:760px){.location-inner{grid-template-columns:1fr}}
+
+    @media(max-width:760px){
+      nav{flex-direction:column;gap:10px}
+      nav a{margin:0 7px;font-size:.9rem}
+      .cards,.about-inner{grid-template-columns:1fr}
+      .hero{min-height:560px}
+    }
+  </style>
+</head>
+<body>
+<header>
+  <nav>
+    <div class="logo">Miraj Travel Agent<span>ሚራጅ የጉዞ ወኪል</span></div>
+    <div>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#location">Location</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="badge">✈️ Your Journey Starts Here</span>
+      <h1>Travel Beyond<br>Boundaries.</h1>
+      <p>Reliable travel assistance for flights, Umrah, Hajj and unforgettable journeys. Let Miraj Travel Agent help make your trip simple and comfortable.</p>
+      <a class="btn" href="tel:0921115519">Call Now</a>
+      <a class="btn secondary" href="https://wa.me/251921115519" target="_blank">WhatsApp</a>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="section-title">
+      <h2>Our Services</h2>
+      <p>Travel solutions designed around you.</p>
+    </div>
+    <div class="cards">
+      <div class="card"><div class="icon">✈️</div><h3>Flight Booking</h3><p>Assistance with flight reservations and travel arrangements for local and international destinations.</p></div>
+      <div class="card"><div class="icon">🕋</div><h3>Umrah & Hajj</h3><p>Travel support for pilgrims, helping you plan your journey with confidence and care.</p></div>
+      <div class="card"><div class="icon">🌍</div><h3>Travel Services</h3><p>Practical assistance for your travel plans, destinations and trip arrangements.</p></div>
+    </div>
+  </section>
+
+  <div class="about" id="about">
+    <section class="about-inner">
+      <div>
+        <h2>Why Choose Miraj?</h2>
+        <p>We aim to make every journey easier through friendly service, clear communication and dependable travel assistance.</p>
+        <br>
+        <p><strong>ሚራጅ የጉዞ ወኪል</strong> — ለጉዞዎ ታማኝ አጋር።</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1000&q=80" alt="Travel road">
+    </section>
+  </div>
+
+
+  <section class="location" id="location">
+    <div class="section-title">
+      <h2>Find Our Location</h2>
+      <p>Visit Miraj Travel Agent or open our location in Google Maps.</p>
+    </div>
+    <div class="location-inner">
+      <div class="location-card">
+        <h3>📍 Miraj Travel Agent</h3>
+        <p>Use the button below to open our location directly in Google Maps and get directions.</p>
+        <br>
+        <a class="btn" href="https://maps.app.goo.gl/9XZUVtpEdhasgzTT9?g_st=ac" target="_blank" rel="noopener">Open Location in Google Maps</a>
+      </div>
+      <div class="qr-box">
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAZoAAAGaAQAAAAAefbjOAAAC4ElEQVR4nO2bQY6jQAxFvwekXhY36KOQG8yRRn0zOEoOMBIsIxH9WdiuqnT3JmI6IWAWKAGeQknO97erSoi7j/HX/QwQUEABBRRQQAHtExI7WmAUEWBuIadZRKS7CjD7A6envF5Aj4d6kuQEAGkBkC7CAQ3JqaGc0JAkeQs97vUCejw0mwDYaX6jnNJFhYEDAFWQZ71eQM+D+nML04i5henGj/xSQK8Bje+k+YhEinQ/9ksBbRLyTJAIYAYAXFtibhaM3d+W4+9JH6g7WRsfU0BrINSOEQ3RT9+d/IGeJIeNjymgNZBqRCUA4/tFSsGBsYPwViE2P6aA1kCmEaYCjZegaAikxZxldTc04kAQh7RApGvIAVdtU2Hs8l1YbfpKYwro/sP+9mkB1EcUW5FIAA05JJOR0Ij9Q+4s0wKSC7RTaQECqKOwKImscQTI/vac3EKUfnbPxYuLZDISEbF/KGsE/ZgAlQxVC88aZAmQjY8poDWQ/+31S5MtRM4Vye+GjzgWpCnhIqYCAHReQ6sOABi7JuY+DwCh5AqXAmtFAD4brkazJxlZY/+QR0TJEGohYH0pzRUT1FZEROwfquY1KitJLiCnRmtOsxVT+IgjQNlZZgEoVQdL12q5eXjjYwpoDXTbj8g9y+Teor4W/YgjQFU/Qk8mFAv8mncmcmxERBwB6s8t0J9F+NEBwPym012aTgBApLuK9S1eY0wBrdEIdQrJ58V1nYxeW2BdbISPOAL0ZX3E4CHgd8uclxvOiIg9Q1U/osSGJYdkGmHNqSnmPo8DlT1d/PBmdbEQunYGuZ/9GmMKaKWPsBK0ujHkj1p9xvqIQ0G+pws9zUfInxwluhe0rKJ5kTEF9H+gOdehYru7rAg5x07gI0B1rZGnPX0Fdr1fo2pvR9bYM/TZR5R1ltRll6me84qI2D/0ZU8XgHqJJYtuMOY1jgB93tPln+r1dbTrsYYqoIACCiiggAKqj39dqt/dZWh4NQAAAABJRU5ErkJggg==" alt="QR code for Miraj Travel Agent Google Maps location">
+        <p>Scan this QR code to open our location.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="contact" id="contact">
+    <section class="contact-inner">
+      <h2>Contact Miraj Travel Agent</h2>
+      <p>📞 <a href="tel:0921115519">0921115519</a></p>
+      <p>📞 <a href="tel:0995058313">0995058313</a></p>
+      <p>💬 WhatsApp: <a href="https://wa.me/251921115519" target="_blank">@abuhanifa5519</a></p>
+      <br>
+      <a class="btn" href="https://wa.me/251921115519" target="_blank">Message Us on WhatsApp</a>
+    </section>
+  </div>
+</main>
+
+<footer>© 2026 Miraj Travel Agent — ሚራጅ የጉዞ ወኪል</footer>
+</body>
+</html>
